@@ -2,7 +2,7 @@
 
 A sponsor offers to match donations up to a cap, say $100. Twenty donors give $10 at the same moment. Without coordination, every request reads "$100 left", matches its $10, and the sponsor ends up owing $200.
 
-This repository reproduces that race in a small Laravel API, fixes it with a MySQL named lock, and proves the fix with a test that fires real concurrent requests. It is a from-scratch rebuild of a pattern I used in production on a fundraising platform ([case study](https://rizkik.me/work/funraisin)). No client code is included.
+This repository reproduces that race in a small Laravel API, fixes it with a MySQL named lock, and proves the fix with a test that fires real concurrent requests. It is a from-scratch rebuild of a pattern I used in production on a fundraising platform ([case study](https://rizki.me/work/funraisin)). No client code is included.
 
 ## The race
 
